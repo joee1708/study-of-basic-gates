@@ -63,17 +63,31 @@ Y= A⊕B
 
 
 **PROGRAM**
-
+```
 Program for logic gates and verify its truth table in quartus using Verilog programming
 
- Developed by: RegisterNumber: 
- 
+ Developed by: joel benedict ap RegisterNumber: 212225050019
+ module exp1(a,b,f1,f2,f3,f4,f5,f6,f7);
+input a,b;
+output f1,f2,f3,f4,f5,f6,f7;
+assign f1=a&b;
+assign f2=a|b;
+assign f3=~a;
+assign f4=~f1;
+assign f5=~f2;
+assign f6=a^b;
+assign f7=~(a^b);
+endmodule
+```
 **Logic symbol & Truthtable**
+<img width="436" height="824" alt="image" src="https://github.com/user-attachments/assets/35c2e563-16a0-48a3-a0d4-fd99922b0861" />
 
 **RTL realization Output:** 
+<img width="554" height="352" alt="image" src="https://github.com/user-attachments/assets/4712fa39-d659-4e9c-a298-89989806715a" />
 
 **RTL**
+<img width="834" height="484" alt="image" src="https://github.com/user-attachments/assets/6b3c8c43-0eae-40fc-9b00-203f6985cda8" />
 
 **Result:**
 
-
+Thus the basic logic gates are studied and the truth tables are verified.
